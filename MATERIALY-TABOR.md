@@ -12,12 +12,12 @@ Braki (ilustracje, źródła, materiały) są prowadzone **wyłącznie w tym pli
 | 2 | Przesyłki niebezpieczne (27–43) | 2. Ogólne zasady przewozu przesyłek niebezpiecznych | **zrobione** |
 | 3 | Pojazdy kolejowe i budowa taboru (44–63) | 3. Budowa taboru pasażerskiego | **zrobione** |
 | 4 | Warunki techniczne taboru (64–73) | 4. Warunki techniczne, jakim powinien odpowiadać tabor pasażerski (osobny rozdział) | **zrobione** – zostały braki |
-| 5 | Oznakowanie i symbole na taborze (74–91) | nowy rozdział (dziś jest to podrozdział + tabele w „Rodzajach hamulców”) | do zrobienia |
-| 6 | Wyłączanie taboru z eksploatacji (92–98) | 4. Utrzymanie taboru, wyłączanie i przywracanie do eksploatacji (wg K-1 09.2025 i K-5 05.2025) | **zrobione** |
-| 7 | Oględziny techniczne i zestawianie pociągów (99–129) | Oględziny techniczne pociągu pasażerskiego | do zrobienia |
-| 8 | Rodzaje hamulców (130–141) | Rodzaje hamulców | do zrobienia |
-| 9 | Postępowanie w sytuacjach awaryjnych (142–148) | Obsługa urządzeń wagonowych | do zrobienia |
-| 10 | Próba hamulca (149–155) | Wykonywanie szczegółowej i uproszczonej próby hamulca | do zrobienia |
+| 5 | Oznakowanie i symbole na taborze (74–91) | Oznakowanie i symbole na taborze (osobny rozdział) | **zrobione** |
+| 6 | Wyłączanie taboru z eksploatacji (92–98) | Utrzymanie taboru, wyłączanie i przywracanie do eksploatacji (wg K-1 09.2025 i K-5 05.2025) | **zrobione** |
+| 7 | Oględziny techniczne i zestawianie pociągów (99–129) | Oględziny techniczne pociągu pasażerskiego | **zrobione** – zostały braki |
+| 8 | Rodzaje hamulców (130–141) | Rodzaje hamulców | **zrobione** |
+| 9 | Postępowanie w sytuacjach awaryjnych (142–149) | Obsługa urządzeń wagonowych | **zrobione** – zostały braki |
+| 10 | Próba hamulca (150–156) | Wykonywanie szczegółowej i uproszczonej próby hamulca | **zrobione** – zostały braki |
 | 11 | Masa hamująca (156–161, 178–182) | Obliczanie rzeczywistej oraz wymaganej masy hamującej | **zrobione** |
 | 12 | Wypełnianie karty próby hamulca (162–177) | Wypełnianie karty próby hamulca (nowy rozdział, za masą hamującą) | **zrobione** |
 | – | (brak w prezentacji) | Sprzęganie i rozprzęganie taboru | pozostaje bez zmian |
@@ -53,7 +53,7 @@ Braki (ilustracje, źródła, materiały) są prowadzone **wyłącznie w tym pli
 ### 3. Budowa taboru pasażerskiego (zrobione – zostały braki)
 - [ ] **Kopia zgody producenta** na rendery wózka (sl. 51–55) – zakres (druk, PDF) i nazwa producenta do podpisu rysunków.
 - [x] **Sprzęg samoczynny** – zastąpiony własną ilustracją z opisem elementów (zdjęcia 27WEb i 22WEd), bez materiałów Dellner.
-- [ ] **Rysunek budowy wagonu** (sl. 49) bez zniekształconego logo i barw PKP Intercity – wersja KŚ lub neutralna.
+- [x] **Rysunek budowy wagonu** (sl. 49) bez logo i barw PKP Intercity – wstawiony (`budowa-wagonu-rozstrzelony.jpg`).
 - [ ] Zdjęcia **pojazdu pomocniczego** i **szynowo-drogowego** (sl. 47–48 to zdjęcia producentów, m.in. Elkol).
 - [ ] Potwierdzenie autorstwa: schematy EZT na wózkach klasycznych / Jakobsa (sl. 56, 58), zdjęcie wózka Jakobsa (sl. 59), model sprzęgu śrubowego (sl. 61).
 - [x] Schemat pantografu nożycowego i połówkowego z opisem części – własny rysunek TikZ (rys. „Budowa pantografu nożycowego i połówkowego”). Wikipedia (Odbierak prądu) ma tylko zdjęcia (CC BY-SA), bez schematów – posłużyła jako odniesienie do układu ramion.
@@ -63,14 +63,14 @@ Braki (ilustracje, źródła, materiały) są prowadzone **wyłącznie w tym pli
 - [x] Osobny rozdział: przestrzeń berneńska, blokada drzwi (UIC 560, TSI LOC&PAS, TB0/TB-S, ramka dla kierownika pociągu), zestaw kołowy z ramką Ir-1 § 76 (rytmiczne stuki, ślizganie kół, 20 km/h), łożyska i usprężynowanie, drzwi i gaśnice.
 - [x] Rozstrzygnięcie punktu 4 z listy rozbieżności.
 - [ ] Zdjęcia osi zestawu kołowego z miejscami kontroli oraz płaskiego miejsca, nalepu i wyłupania z miarką (lista ilustracji).
-- [ ] Zdjęcia: zamek skrzydła drzwi, napęd z ryglem, sterownik drzwi nad wejściem (sl. 67–69), z informacją o typie pojazdu.
+- [x] Zdjęcia blokady drzwi (sl. 67–68): tubus blokady drzwi (`blokada-drzwi-tubus.jpg`) i rygiel hakowy EN57AKŚ (`blokada-drzwi-en57aks.jpg`). Do uzupełnienia: sterownik drzwi nad wejściem (sl. 69).
 - [ ] Rysunek **przestrzeni berneńskiej** (sl. 65) w czytelnej rozdzielczości.
 - [ ] Zdjęcia uszkodzeń zestawu kołowego: nalepy, rowek kontrolny, znaki kontrolne obręczy (sl. 70–73). Część jest w `rr/` i `photo-src/` – trzeba potwierdzić, które wykorzystać.
 - [ ] Wzory nalepek **R1** i **M** (skan lub rysunek).
 
-### 5. Oznakowanie i symbole na taborze (sl. 74–91)
-- [ ] Pliki źródłowe grafik `01_uklad_oznaczen` … `12_woda_wc` (PNG/SVG) – rysunki autorskie, nadają się do podręcznika bez zmian.
-- [ ] Zdjęcie tablicy oznaczeń EZT („oznaczenia_ezt_pas.jpg”, sl. 167) w pełnej rozdzielczości.
+### 5. Oznakowanie i symbole na taborze (sl. 74–91) (zrobione)
+- [x] Osobny rozdział w `tabor.tex` wraz z przeniesionymi tabelami oznaczeń hamulca i wyposażenia wagonowego.
+- [x] Grafiki `01_uklad_oznaczen` … `11_woda_wc` wyrenderowane z SVG prezentacji do PNG (`oznaczenia-*.png` w `skryptkierownik-img/`).
 - [x] Norma **PN-EN 15877-2:2013** – KŚ mają licencję, także do celów szkoleniowych. W podręczniku cytować **tylko numer normy** (bez przytaczania jej treści i rysunków).
 
 ### 6. Wyłączanie taboru z eksploatacji (sl. 92–98)
@@ -83,26 +83,25 @@ Braki (ilustracje, źródła, materiały) są prowadzone **wyłącznie w tym pli
 ### 7. Oględziny techniczne i zestawianie pociągów (sl. 99–129)
 - [x] Nowa wersja tekstu od autora przeniesiona (warunki wykonywania oględzin wg Ir-1 § 14, podział na układy, 4 zdjęcia usterek).
 - [x] Zdjęcia `ogledziny-znaki-kontrolne.jpg` i `ogledziny-uszkodzenie-lozyska.jpg` – te same co w wersji autora; autor: **Ryszard Grzecznik** (dopisany w `copyright.tex`, razem z dwoma wcześniejszymi). Pozostałe zdjęcia w rozdziale o oględzinach pochodzą od zespołu instruktorskiego.
-- [ ] Teksty z diagramów na sl. 100–103 – nie da się ich odczytać automatycznie, a w prezentacji są skrótowe. Potrzebne rozwinięcie: częstotliwość oględzin (raz na 24 h?), kto je wykonuje, metody (wzrok, słuch, temperatura, zapach).
+- [x] Metody oględzin (wzrok, słuch, dotyk, węch), zdjęcie pęknięcia ramy wózka ze sl. 123 (`ogledziny-pekniecie-ramy-wozka.jpg`) oraz rozwinięcie sl. 129 „Sposoby zestawiania pociągów pasażerskich” (Ir-9).
+- [ ] Teksty z diagramów na sl. 100–103 – w prezentacji są same śródtytuły; do ewentualnego dopisania częstotliwość oględzin.
 - [ ] Zdjęcia usterek (sl. 104–127): opis, co dokładnie widać na każdym zdjęciu (np. „nalep 45 mm na kole 1. osi”), (autorstwo potwierdzone – zespół instruktorski, poza zdjęciami R. Grzecznika).
 - [ ] Graniczna grubość wstawki (10 mm, sl. 104) – źródło przepisu.
-- [ ] Rozwinięcie slajdu 129 „Sposoby zestawiania pociągów pasażerskich” (Ir-9): pełna lista wymogów, rola kierownika pociągu.
+- [ ] Rozwinięcie slajdu 129 „Sposoby zestawiania pociągów pasażerskich” (Ir-9): ewentualna pełniejsza lista wymogów szczególnych.
 
-### 8. Rodzaje hamulców (sl. 130–141)
-- [ ] Schematy: zasada działania hamulca pneumatycznego (sl. 133), zawór rozrządczy (sl. 134), element wykonawczy klockowy i tarczowy (sl. 135). Trzeba ustalić źródło (rysunki własne czy producenta).
-- [ ] Zdjęcia hamulca sprężynowego (wskaźnik), hamulca ręcznego (koło), płozy hamulca szynowego.
-- [ ] Ilustracja hamulca ep na sl. 136 („E/P” w stylu grafiki AI) jest ozdobnikiem i nie nadaje się do podręcznika. Potrzebny schemat albo rezygnacja z ilustracji.
-- [ ] Rozstrzygnięcie rozbieżności 1 (ep: zespolony czy niezespolony).
+### 8. Rodzaje hamulców (sl. 130–141) (zrobione)
+- [x] Dodany opis działania zaworu rozrządczego (sl. 134) oraz nowe schematy hamulca **ep** (`hamulec-ep-schemat.jpg`, sl. 136) i **ed** (`hamulec-ed-schemat.jpg`, sl. 137); tabele symboli przeniesione do rozdziału o oznakowaniu.
+- [ ] Opcjonalnie: zdjęcia hamulca sprężynowego (wskaźnik), hamulca ręcznego (koło), płozy hamulca szynowego.
+- [x] Rozstrzygnięcie rozbieżności 1 (ep: zespolony, ale niesamoczynny).
 
-### 9. Postępowanie w sytuacjach awaryjnych (sl. 142–148)
-- [ ] **Treść** do slajdów o usterkach drzwi, toalety i windy. Slajdy mają tylko zdjęcia oraz hasła (S, R, R+S; brak zasilania, opadnięcie windy, uszkodzenie prowadnic, łyżwy). Potrzebne procedury krok po kroku dla typów pojazdów KŚ.
-- [ ] Opis zdjęć sterowników (który typ pojazdu, które elementy).
+### 9. Postępowanie w sytuacjach awaryjnych (sl. 142–149) (zrobione – zostały braki)
+- [x] Dodane tryby serwisowe toalety (`S`, `R`, `R+S`, sl. 147) oraz procedura postępowania przy opadnięciu/braku podnoszenia windy ze sl. 149 (wyłączniki krańcowe z `winda-krancowki.jpg`, pompa ręczna, wyciek hydrauliczny).
 - [ ] Aktualizacja listy pojazdów w obecnym rozdziale (EN75, Elf 2, Newag AKŚ, 35WE, EN76/27WEb). Czy doszły nowe serie (np. 31WEbc)?
 
-### 10. Próba hamulca (sl. 149–155)
-- [ ] Rozstrzygnięcie rozbieżności 3.
+### 10. Próba hamulca (sl. 150–156) (zrobione – zostały braki)
+- [x] Rozdział uporządkowany na sekcje (cel i podział, próba szczegółowa krok po kroku, próba uproszczona, sygnały) zgodnie ze sl. 150–156 oraz K-5 § 11–14.
 - [x] Wartości potwierdzone przez autora i już w tekście: 0,48 MPa na końcu pociągu, spadek w przewodzie zasilającym ≤ 0,07 MPa w 5 min, ciśnienie w cylindrach przy próbie ep 0,10–0,15 MPa.
-- [ ] Zdjęcia manometrów (sl. 151–155) w pełnej rozdzielczości, z typem pojazdu.
+- [ ] Zdjęcia manometrów (sl. 152–156) w pełnej rozdzielczości, z typem pojazdu.
 
 ### 11. Masa hamująca (sl. 156–161, 178–182)
 - [x] Rozdział zaktualizowany wg Ir-1 (zm. 19, od 01.07.2026) § 19–21, K-6 (03.2026) § 11 i zał. 5, K-2 (05.2025) § 13: źródła w przypisach (zamiast „K-2 rozdz. VIII § 28”), tablice A–D (400/700/1000/1300 m, S/W, co 1‰), nowy przykład (tablica A, 15‰, Pr 84 → 55 km/h) i własna tabela-wycinek zamiast skanu starej tablicy, kto liczy (KP), masa brutto, ładowny/próżny, ED → R, kolejność sposobów przy wyłączonym hamulcu, wspólne wózki, zezwolenie dyspozytora i rozkaz pisemny (Ir-1 § 21 ust. 10–11). Do ramki o masie ogólnej dopisany pociąg międzynarodowy (Ir-1 § 19 ust. 1 pkt 2).
