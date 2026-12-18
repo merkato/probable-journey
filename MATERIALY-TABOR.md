@@ -95,6 +95,7 @@ Braki (ilustracje, źródła, materiały) są prowadzone **wyłącznie w tym pli
 - [x] Rozstrzygnięcie rozbieżności 1 (ep: zespolony, ale niesamoczynny).
 
 ### 9. Postępowanie w sytuacjach awaryjnych (sl. 142–149) (zrobione – zostały braki)
+- [x] Zdjęcia zespołu instruktorskiego (S. Janaszak, T. Nycz, 12.2026): wyłączniki krańcowe podnośnika Elf 2 (zamiast renderu `winda-krancowki.jpg`, plik zostaje nieużywany), awaryjna obsługa i pilot podnośnika EN75, szafa i wyłącznik główny oraz rozłożony podnośnik Elf 2, rampa w słupku 31WEbc, awaryjne otwieranie drzwi (EN75, Elf 2, 31WEbc).
 - [x] Dodane tryby serwisowe toalety (`S`, `R`, `R+S`, sl. 147) oraz procedura postępowania przy opadnięciu/braku podnoszenia windy ze sl. 149 (wyłączniki krańcowe z `winda-krancowki.jpg`, pompa ręczna, wyciek hydrauliczny).
 - [ ] Aktualizacja listy pojazdów w obecnym rozdziale (EN75, Elf 2, Newag AKŚ, 35WE, EN76/27WEb). Czy doszły nowe serie (np. 31WEbc)?
 
